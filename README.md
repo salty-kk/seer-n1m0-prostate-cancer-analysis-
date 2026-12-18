@@ -52,3 +52,8 @@ The scripts create the following local directories:
 - `04_figures/` — figures in PDF, TIFF, and PNG formats.
 
 These directories are excluded from version control.
+
+
+## Initial research plan
+
+The original written research plan and a summary of its evolution into the final N1M0 study are available in [SUPPLEMENTARY/Initial_Research_Plan_and_Study_Evolution.md](SUPPLEMENTARY/Initial_Research_Plan_and_Study_Evolution.md). The original plan addressed a broader high-risk M0 population and is not presented as a complete protocol for the final N1M0 analysis.
